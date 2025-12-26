@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — AddUP</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+        <!-- Header -->
+    <header class="header">
+        <div class="title">
+            <a href="index.html" class="brand">
+                <img src="AddUP_logo.png" alt="AddUP" class="site-logo">
+                <span class="brand-text">AddUP</span>
+            </a>
+        </div>
+        <div class="navi">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="boost">
+            <button class="primary-btn" aria-label="Show us how to scale">
+                <span class="btn-text">show us how to scale</span>
+                <span class="btn-icon"><i class="fa fa-rocket" aria-hidden="true"></i></span>
+            </button>
+        </div>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+            <span class="hamburger" aria-hidden="true"></span>
+        </button>
+    </header>
+    <section class="container">
+        <h2>Contact Us</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="primary-btn">Send Message</button>
+        </form>
+    </section>
+
+    <script>
+    (function(){
+      function initNavToggles(){
+        document.querySelectorAll('.nav-toggle').forEach(function(btn){
+          btn.addEventListener('click', function(e){
+            var header = btn.closest('.header');
+            var open = header.classList.toggle('nav-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+        });
+        document.querySelectorAll('.navi a').forEach(function(a){
+          a.addEventListener('click', function(){
+            document.querySelectorAll('.header.nav-open').forEach(function(h){ h.classList.remove('nav-open'); });
+            document.querySelectorAll('.nav-toggle[aria-expanded="true"]').forEach(function(b){ b.setAttribute('aria-expanded','false'); });
+          });
+        });
+      }
+      if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initNavToggles); else initNavToggles();
+    })();
+    </script>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-col about">
+                <h3>AddUP</h3>
+                <p>We scale stores with attention-grabbing creatives and conversion-driven growth strategies.</p>
+            </div>
+            <div class="footer-col links">
+                <h4>Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact">
+                <h4>Contact</h4>
+                <p>Email: <a href="aman.12106020@gmial.com">aman.12106020@gmial.com</a></p>
+                <p>Phone: +91 6201235605</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 AddUP — All rights reserved.</div>
+    </footer>
+</body>
+</html>

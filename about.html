@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — AddUP</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="title">
+            <a href="index.html" class="brand">
+                <img src="AddUP_logo.png" alt="AddUP" class="site-logo">
+                <span class="brand-text">AddUP</span>
+            </a>
+        </div>
+        <div class="navi">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="boost">
+            <button class="primary-btn" aria-label="Show us how to scale">
+                <span class="btn-text">show us how to scale</span>
+                <span class="btn-icon"><i class="fa fa-rocket" aria-hidden="true"></i></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="Maincontainer">
+        <div class="site-wrapper">
+            <section class="about-hero">
+                <div class="templates-inner">
+                    <span class="kicker">WHO WE ARE</span>
+                    <h1 class="templates-title">We Help Brands Scale With High-Impact Creatives</h1>
+                    <p class="templates-desc">AddUP is a performance-driven creative agency focused on D2C growth. We design, test, and scale ad campaigns that convert.</p>
+                </div>
+            </section>
+
+            <section class="about-content">
+                <div style="max-width:1000px;margin:24px auto;padding:0 16px;">
+                    <h2>Our Approach</h2>
+                    <br>
+                    <p>We combine data and creative craft to deliver ad creative that converts. From research and ideation to production and optimization, we partner with brands to scale sustainably.</p>
+<br>
+                    <h3>Team</h3>
+                    <br>
+                    <p>Our team includes strategists, copywriters, designers, and media specialists.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script>
+    (function(){
+      function initNavToggles(){
+        document.querySelectorAll('.nav-toggle').forEach(function(btn){
+          btn.addEventListener('click', function(e){
+            var header = btn.closest('.header');
+            var open = header.classList.toggle('nav-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+        });
+        document.querySelectorAll('.navi a').forEach(function(a){
+          a.addEventListener('click', function(){
+            document.querySelectorAll('.header.nav-open').forEach(function(h){ h.classList.remove('nav-open'); });
+            document.querySelectorAll('.nav-toggle[aria-expanded="true"]').forEach(function(b){ b.setAttribute('aria-expanded','false'); });
+          });
+        });
+      }
+      if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initNavToggles); else initNavToggles();
+    })();
+    </script>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-col about">
+                <h3>AddUP</h3>
+                <p>We scale stores with attention-grabbing creatives and conversion-driven growth strategies.</p>
+            </div>
+            <div class="footer-col links">
+                <h4>Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact">
+                <h4>Contact</h4>
+                <p>Email: <a href="aman.12106020@gmial.com">aman.12106020@gmial.com</a></p>
+                <p>Phone: +91 6201235605</p>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 AddUP — All rights reserved.</div>
+    </footer>
+</body>
+
+</html>
